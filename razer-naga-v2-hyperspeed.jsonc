@@ -1,0 +1,31 @@
+{
+  "name": "Razer Naga V2 HyperSpeed",
+  "vid": "0x1532",
+  "pid": "0x00b4",
+  "interface": 0,
+  "transaction_id": "0x1f",
+  "profiles": [0, 1, 2, 3, 4, 5],
+  "layers": ["normal", "hypershift"],
+  "dpi_max": 30000,
+  "buttons": [
+    { "id": "0x01", "name": "left" },
+    { "id": "0x02", "name": "right" },
+    { "id": "0x03", "name": "middle" },
+    { "id": "0x34", "name": "tilt-left" },
+    { "id": "0x35", "name": "tilt-right" },
+    { "id": "0x40", "name": "mouse-01" },
+    { "id": "0x43", "name": "mouse-04" },
+    { "id": "0x46", "name": "mouse-07" },
+    { "id": "0x49", "name": "mouse-10" },
+    { "id": "0x41", "name": "mouse-02" },
+    { "id": "0x44", "name": "mouse-05" },
+    { "id": "0x47", "name": "mouse-08" },
+    { "id": "0x4a", "name": "mouse-11" },
+    { "id": "0x42", "name": "mouse-03" },
+    { "id": "0x45", "name": "mouse-06" },
+    { "id": "0x48", "name": "mouse-09" },
+    { "id": "0x4b", "name": "mouse-12" },
+    { "id": "0x09", "name": "wheel-up" },
+    { "id": "0x0a", "name": "wheel-down" }
+  ]
+}
